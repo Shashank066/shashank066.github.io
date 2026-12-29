@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#f9f7ef">
+  <meta name="description" content="Find cover art and edit song tags on Android with Album Art Changer. Get the free or Pro edition, read each privacy policy, or contact OCD Apps.">
+  <title>Album Art Changer for Android · OCD Apps</title>
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <style>
+    :root {
+      --ink: #102f30;
+      --muted: #4a605f;
+      --green: #00685d;
+      --rule: #c8d3cc;
+      --paper: #f9f7ef;
+    }
+    * { box-sizing: border-box; }
+    body {
+      background: var(--paper);
+      color: var(--ink);
+      font: 1rem/1.5 system-ui, sans-serif;
+      margin: 0 auto;
+      width: min(68rem, 88%);
+    }
+    header, .brand, .support, .edition, .links, .store {
+      display: flex;
+      align-items: center;
+    }
+    header, .edition { justify-content: space-between; }
+    header { padding: 1.5rem 0; border-bottom: 1px solid var(--rule); }
+    .brand { gap: .65rem; font-size: 1.3rem; font-weight: 750; letter-spacing: -.045em; }
+    a { color: var(--green); text-underline-offset: .21em; }
+    a:hover { text-decoration-thickness: .14em; }
+    a:focus-visible { outline: 3px solid #b63c12; outline-offset: .3rem; }
+    .support { gap: .45rem; font-weight: 600; }
+    .intro {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      gap: 2rem;
+      padding: clamp(2.25rem, 6vw, 5rem) 0;
+    }
+    h1, h2, p { margin: 0; }
+    h1 {
+      font-size: clamp(3.25rem, 7.6vw, 6.3rem);
+      font-weight: 760;
+      line-height: .98;
+      letter-spacing: -.05em;
+      margin-bottom: 1.5rem;
+    }
+    .intro p { font-size: clamp(1.08rem, 1.6vw, 1.28rem); max-width: 39ch; text-wrap: pretty; color: var(--muted); }
+    .art { display: block; width: 100%; height: auto; }
+    .editions { border-bottom: 1px solid var(--rule); margin-bottom: 3rem; }
+    .edition { border-top: 1px solid var(--rule); padding: 1.5rem 0; gap: 1rem; }
+    h2 { font-size: clamp(1.3rem, 2.4vw, 1.65rem); line-height: 1.2; letter-spacing: -.035em; }
+    .edition p { font-size: .97rem; color: var(--muted); margin-top: .3rem; }
+    .links { gap: clamp(1.4rem, 3.5vw, 3rem); flex-wrap: wrap; }
+    .links a { font-size: .98rem; font-weight: 600; }
+    .store {
+      gap: .75rem;
+      padding: .85rem 1.4rem;
+      background: var(--green);
+      color: white;
+      border-radius: 2rem;
+      text-decoration: none;
+    }
+    .store:hover { background: var(--ink); }
+    @media (max-width: 48rem) {
+      header { padding: 1.1rem 0; }
+      .intro { grid-template-columns: 1fr; gap: 1.5rem; padding: 2.25rem 0 1.5rem; }
+      h1 { font-size: clamp(2.45rem, 12vw, 4.4rem); margin-bottom: 1rem; }
+      .intro p { max-width: 43ch; }
+      .art { width: min(95%, 23rem); margin: auto; }
+      .edition { align-items: start; flex-direction: column; }
+      .links { gap: .9rem 1.3rem; }
+      .links a { font-size: .93rem; }
+      .store { padding: .75rem 1.1rem; gap: .45rem; }
+    }
+    @media (max-width: 23rem) {
+      .brand { font-size: 1.1rem; }
+      .support { font-size: .9rem; }
+      .links { gap: .85rem; }
+      .store { padding: .7rem .85rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand"><img src="mark.svg" width="38" height="38" alt="">OCD Apps</div>
+    <a class="support" href="mailto:droidprosuppo@gmail.com">
+      <svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round">
+        <rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 6 9 7 9-7"/>
+      </svg>
+      Email support
+    </a>
+  </header>
+  <main>
+    <div class="intro">
+      <div>
+        <h1>Album Art Changer</h1>
+        <p>Find missing covers or pick a photo from your gallery. Save artwork and tags directly to your music files on Android.</p>
+      </div>
+      <img class="art" src="cover.svg" width="560" height="386" alt="">
+    </div>
+    <div class="editions">
+      <section class="edition" aria-labelledby="free">
+        <div>
+          <h2 id="free">Album Art Changer</h2>
+          <p>Free with ads</p>
+        </div>
+        <div class="links">
+          <a class="store" href="https://play.google.com/store/apps/details?id=ocd.perfect.albumartchanger.free" aria-label="Google Play — Album Art Changer Free">Google Play <span aria-hidden="true">↗</span></a>
+          <a href="Privacy-Policy/" aria-label="Privacy policy for Album Art Changer Free">Privacy policy</a>
+        </div>
+      </section>
+      <section class="edition" aria-labelledby="pro">
+        <div>
+          <h2 id="pro">Album Art Changer Pro</h2>
+          <p>Ad-free</p>
+        </div>
+        <div class="links">
+          <a class="store" href="https://play.google.com/store/apps/details?id=shashank066.AlbumArtChanger.Pro" aria-label="Google Play — Album Art Changer Pro">Google Play <span aria-hidden="true">↗</span></a>
+          <a href="Album-Art-Changer-Pro/" aria-label="Privacy policy for Album Art Changer Pro">Privacy policy</a>
+        </div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
